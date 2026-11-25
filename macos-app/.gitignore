@@ -1,0 +1,4 @@
+# 构建原料与产物都不入库（dmg 600MB+、固化后的 .app 1GB+）
+build/
+work/
+archive/
